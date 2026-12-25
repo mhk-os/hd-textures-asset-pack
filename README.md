@@ -14,7 +14,7 @@ Open Mods in the game, choose Asset Packs, download HD Textures and choose Apply
 
 ## Development
 
-The scripts in `Tools` enlarge the textures of the game. [Upscaling textures](https://mhk-os.github.io/mhk-os/asset-packs/upscaling.html) explains how to run them.
+The scripts in `Tools` enlarge the textures of the game. [Tools/README.md](Tools/README.md) explains how to run them.
 
 ## Credits
 
